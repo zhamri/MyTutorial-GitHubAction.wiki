@@ -16,3 +16,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm install
 ```
+>backend and frontend jobs run at the same time.
