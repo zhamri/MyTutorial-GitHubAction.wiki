@@ -122,5 +122,5 @@ Workflow
 | Job      | Parallel by default |
 | Step     | Sequential only     |
 
-
+>A workflow defines the entire automation process, a job represents a major phase executed on a runner, and a step is a single command or action executed sequentially within a job.
 
